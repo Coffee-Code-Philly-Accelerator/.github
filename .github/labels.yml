@@ -1,0 +1,169 @@
+# Label configuration for Coffee Code Philly Accelerator
+# This file is used by the label-sync workflow to maintain consistent labels across repositories
+
+# Priority labels
+- name: priority:critical
+  color: 'b60205'
+  description: 'Critical priority - address immediately'
+
+- name: priority:high
+  color: 'd93f0b'
+  description: 'High priority - address soon'
+
+- name: priority:medium
+  color: 'fbca04'
+  description: 'Medium priority - normal queue'
+
+- name: priority:low
+  color: '0e8a16'
+  description: 'Low priority - nice to have'
+
+# Type labels
+- name: bug
+  color: 'd73a4a'
+  description: 'Something is not working correctly'
+
+- name: enhancement
+  color: 'a2eeef'
+  description: 'New feature or request'
+
+- name: documentation
+  color: '0075ca'
+  description: 'Improvements or additions to documentation'
+
+- name: security
+  color: 'ff0000'
+  description: 'Security-related issue or improvement'
+
+- name: performance
+  color: '5319e7'
+  description: 'Performance improvement'
+
+- name: refactoring
+  color: 'bfdadc'
+  description: 'Code refactoring with no functional changes'
+
+- name: test
+  color: 'fff000'
+  description: 'Testing-related changes'
+
+- name: ci/cd
+  color: '128A0C'
+  description: 'Continuous integration or deployment changes'
+
+- name: dependencies
+  color: '0366d6'
+  description: 'Dependency updates'
+
+# Status labels
+- name: status:blocked
+  color: 'd73a4a'
+  description: 'Blocked by another issue or external factor'
+
+- name: status:in-progress
+  color: 'fbca04'
+  description: 'Work in progress'
+
+- name: status:needs-review
+  color: 'ffb700'
+  description: 'Awaiting code review'
+
+- name: status:changes-requested
+  color: 'c5def5'
+  description: 'Changes requested by reviewer'
+
+- name: status:ready-to-merge
+  color: '0e8a16'
+  description: 'Approved and ready to merge'
+
+- name: status:on-hold
+  color: 'ffffff'
+  description: 'On hold - not actively being worked on'
+
+# Community labels
+- name: good-first-issue
+  color: '7057ff'
+  description: 'Good for newcomers'
+
+- name: help-wanted
+  color: '008672'
+  description: 'Extra attention is needed'
+
+- name: first-time-contributor
+  color: 'blueviolet'
+  description: 'First contribution from this user'
+
+- name: community
+  color: 'ff69b4'
+  description: 'Community-related tasks and discussions'
+
+- name: mentorship
+  color: 'fef2c0'
+  description: 'Mentorship opportunity'
+
+# Area labels
+- name: area:frontend
+  color: 'c2e0c6'
+  description: 'Frontend code'
+
+- name: area:backend
+  color: 'c2e0c6'
+  description: 'Backend code'
+
+- name: area:infrastructure
+  color: 'c2e0c6'
+  description: 'Infrastructure and DevOps'
+
+- name: area:database
+  color: 'c2e0c6'
+  description: 'Database-related changes'
+
+- name: area:api
+  color: 'c2e0c6'
+  description: 'API-related changes'
+
+- name: area:ui/ux
+  color: 'c2e0c6'
+  description: 'User interface and experience'
+
+# Special labels
+- name: breaking-change
+  color: 'd73a4a'
+  description: 'Breaking change - requires major version bump'
+
+- name: duplicate
+  color: 'cfd3d7'
+  description: 'This issue or pull request already exists'
+
+- name: invalid
+  color: 'e4e669'
+  description: 'This does not seem right'
+
+- name: wontfix
+  color: 'ffffff'
+  description: 'This will not be worked on'
+
+- name: question
+  color: 'd876e3'
+  description: 'Further information is requested'
+
+- name: discussion
+  color: 'cc317c'
+  description: 'Open for discussion'
+
+- name: needs-triage
+  color: 'ededed'
+  description: 'Needs initial triage and categorization'
+
+- name: stale
+  color: 'eeeeee'
+  description: 'Inactive for a long time'
+
+# Event-specific labels
+- name: hackathon
+  color: 'ff6347'
+  description: 'Related to hackathon events'
+
+- name: coffee-and-code
+  color: '6f4e37'
+  description: 'Related to Coffee & Code sessions'

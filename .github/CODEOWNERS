@@ -1,0 +1,68 @@
+# CODEOWNERS file for Coffee Code Philly Accelerator
+#
+# This file defines individuals or teams responsible for code in this repository.
+# Code owners are automatically requested for review when someone opens a PR that modifies code they own.
+#
+# More info: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owners for everything in the repo
+# These owners will be requested for review when someone opens a PR,
+# unless a later match takes precedence.
+* @Coffee-Code-Philly-Accelerator/core-maintainers
+
+# Organization governance and community health files
+/.github/ @Coffee-Code-Philly-Accelerator/owners
+/CODE_OF_CONDUCT.md @Coffee-Code-Philly-Accelerator/owners
+/GOVERNANCE.md @Coffee-Code-Philly-Accelerator/owners
+/SECURITY.md @Coffee-Code-Philly-Accelerator/owners
+
+# Community-facing documentation
+/CONTRIBUTING.md @Coffee-Code-Philly-Accelerator/community-managers
+/SUPPORT.md @Coffee-Code-Philly-Accelerator/community-managers
+/docs/ @Coffee-Code-Philly-Accelerator/community-managers
+
+# GitHub Actions workflows and automation
+/.github/workflows/ @Coffee-Code-Philly-Accelerator/core-maintainers
+
+# Repository templates
+/ISSUE_TEMPLATE/ @Coffee-Code-Philly-Accelerator/community-managers
+/pull_request_template.md @Coffee-Code-Philly-Accelerator/community-managers
+
+# Infrastructure and deployment configurations
+# Uncomment and customize for specific repos:
+# /infrastructure/ @Coffee-Code-Philly-Accelerator/infrastructure-team
+# /.github/workflows/deploy*.yml @Coffee-Code-Philly-Accelerator/infrastructure-team
+# /docker/ @Coffee-Code-Philly-Accelerator/infrastructure-team
+# /kubernetes/ @Coffee-Code-Philly-Accelerator/infrastructure-team
+
+# Security-sensitive files
+# Uncomment and customize as needed:
+# /secrets/ @Coffee-Code-Philly-Accelerator/owners
+# /.env.example @Coffee-Code-Philly-Accelerator/owners
+# /security/ @Coffee-Code-Philly-Accelerator/security-team
+
+# Frontend code (example)
+# Uncomment and customize for specific repos:
+# /frontend/ @Coffee-Code-Philly-Accelerator/frontend-team
+# *.css @Coffee-Code-Philly-Accelerator/frontend-team
+# *.scss @Coffee-Code-Philly-Accelerator/frontend-team
+# *.tsx @Coffee-Code-Philly-Accelerator/frontend-team
+# *.jsx @Coffee-Code-Philly-Accelerator/frontend-team
+
+# Backend code (example)
+# Uncomment and customize for specific repos:
+# /backend/ @Coffee-Code-Philly-Accelerator/backend-team
+# /api/ @Coffee-Code-Philly-Accelerator/backend-team
+
+# Database migrations and schemas (example)
+# Uncomment and customize for specific repos:
+# /migrations/ @Coffee-Code-Philly-Accelerator/database-team
+# /schema/ @Coffee-Code-Philly-Accelerator/database-team
+
+# Testing
+# /tests/ @Coffee-Code-Philly-Accelerator/core-maintainers
+# *.test.* @Coffee-Code-Philly-Accelerator/core-maintainers
+# *.spec.* @Coffee-Code-Philly-Accelerator/core-maintainers
+
+# Note: Repository-specific CODEOWNERS files can override these defaults
+# Place a CODEOWNERS file in a specific repo to define custom ownership
