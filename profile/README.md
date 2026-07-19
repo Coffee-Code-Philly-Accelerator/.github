@@ -18,7 +18,7 @@ Welcome to the Coffee Code Philly Accelerator GitHub organization! We're a vibra
 
 ## 🔥 Featured Projects
 
-### [📅 phillycodes.rsvp](https://github.com/Coffee-Code-Philly-Accelerator/phillycodes.rsvp)
+### [📅 codephilly.com](https://github.com/Coffee-Code-Philly-Accelerator/codephilly.com)
 Event management platform for our community. Find upcoming Coffee & Code sessions, hackathons, and workshops.
 
 **Tech Stack**: [To be documented]
@@ -48,8 +48,8 @@ Infrastructure as code, deployment configs, and DevOps tooling for our projects.
 
 ### 🆕 New to the Community?
 
-1. **Join an Event**: Visit [phillycodes.rsvp](https://phillycodes.rsvp) and RSVP for an upcoming session
-2. **Connect Online**: Join our Discord/Slack (links on phillycodes.rsvp)
+1. **Join an Event**: Visit [codephilly.com](codephilly.com) and RSVP for an upcoming session
+2. **Connect Online**: Join our Discord/Slack (links on codephilly.com)
 3. **Browse Issues**: Look for issues labeled [`good-first-issue`](https://github.com/search?q=org%3ACoffee-Code-Philly-Accelerator+label%3Agood-first-issue+state%3Aopen&type=issues)
 4. **Read Our Guides**: Check out [CONTRIBUTING.md](https://github.com/Coffee-Code-Philly-Accelerator/.github/blob/main/.github/CONTRIBUTING.md)
 
@@ -97,7 +97,7 @@ Infrastructure as code, deployment configs, and DevOps tooling for our projects.
 ### ☕ Coffee & Code Sessions
 Regular meetups where we code, collaborate, and connect.
 
-**When**: Check [phillycodes.rsvp](https://phillycodes.rsvp) for schedule
+**When**: Check [codephilly.com](codephilly.com) for schedule
 **Where**: Various cafes and coworking spaces in Philadelphia
 
 ### 🏆 Franklin Hacks
@@ -109,7 +109,7 @@ Our flagship hackathon event celebrating innovation and creativity.
 ### 🎓 Workshops & Learning
 Hands-on workshops covering various tech topics.
 
-**Schedule**: Check phillycodes.rsvp for upcoming sessions
+**Schedule**: Check codephilly.com for upcoming sessions
 
 ---
 
@@ -142,7 +142,7 @@ Learn about our organizational structure, decision-making process, and how to ge
 - [FAQ](https://github.com/Coffee-Code-Philly-Accelerator/.github/blob/main/docs/faq.md)
 
 ### Community Links
-- 🌐 **Website**: [phillycodes.rsvp](https://phillycodes.rsvp)
+- 🌐 **Website**: [codephilly.com](https://codephilly.com)
 - 💬 **Chat**: Discord/Slack (links on website)
 - 📧 **Email**: coffeecodephl@gmail.com
 - 🐦 **Social**: [TBD - add your social links]
@@ -202,7 +202,7 @@ Individual repositories may use different licenses - check the LICENSE file in e
 
 ### Built with ☕ in Philadelphia
 
-**[Join Us](https://phillycodes.rsvp)** | **[Contribute](https://github.com/Coffee-Code-Philly-Accelerator/.github/blob/main/.github/CONTRIBUTING.md)** | **[Connect](mailto:coffeecodephl@gmail.com)**
+**[Join Us](https://codephilly.com)** | **[Contribute](https://github.com/Coffee-Code-Philly-Accelerator/.github/blob/main/.github/CONTRIBUTING.md)** | **[Connect](mailto:coffeecodephl@gmail.com)**
 
 *Transforming ideas into impact, one line of code at a time.*
 
